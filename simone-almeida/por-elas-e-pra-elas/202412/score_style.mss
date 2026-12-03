@@ -515,16 +515,17 @@
     <oddHeaderR>$p</oddHeaderR>
     <showFooter>1</showFooter>
     <footerFirstPage>0</footerFirstPage>
-    <footerOddEven>1</footerOddEven>
+    <footerOddEven>0</footerOddEven>
     <evenFooterL></evenFooterL>
     <evenFooterC>marcuswlima@gmail.com
 @marcuswlima_
 $M</evenFooterC>
     <evenFooterR></evenFooterR>
     <oddFooterL></oddFooterL>
-    <oddFooterC>marcuswlima@gmail.com
-@marcuswlima_
-$M</oddFooterC>
+    <oddFooterC>$c
+@_marcuswlima
+marcuswlima@gmail.com
+$F</oddFooterC>
     <oddFooterR></oddFooterR>
     <voltaPosAbove x="0" y="-3"/>
     <voltaHook>2.2</voltaHook>

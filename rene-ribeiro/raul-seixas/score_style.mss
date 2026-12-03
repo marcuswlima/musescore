@@ -520,7 +520,8 @@
     <oddFooterL></oddFooterL>
     <oddFooterC>$c
 @_marcuswlima
-marcuswlima@gmail.com</oddFooterC>
+marcuswlima@gmail.com
+$F</oddFooterC>
     <oddFooterR></oddFooterR>
     <voltaPosAbove x="0" y="-3"/>
     <voltaHook>2.2</voltaHook>
