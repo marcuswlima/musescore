@@ -44,6 +44,9 @@ repertorio=(
     "cev|10-11|Close to You"
     "cev|12|We're All Alone"
     "sa|14|Madalena"
+    "cev|13|Fly me to Moon"
+    "cev|14|My Way"
+    "cev|15-16|O por do Sol"
 )
 
 #############################

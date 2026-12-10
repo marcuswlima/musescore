@@ -17,3 +17,12 @@ yt-dlp -x --audio-format mp3 -o "We're All Alone - Rita Coolidge.%(ext)s"   "htt
 #yt-dlp -x --audio-format mp3 -o "Amelinha-Meu Presentimento.%(ext)s"      "https://www.youtube.com/watch?v=tUnSAT-RimI" --force-overwrites
 
 
+
+yt-dlp -x --audio-format mp3 -o "Fly Me To The Moon.mp3"  "https://www.youtube.com/watch?v=ZEcqHA7dbwM"
+
+yt-dlp -x --audio-format mp3 -o "frank sinatra My Way.mp3" "https://www.youtube.com/watch?v=qQzdAsjWGPg"
+
+
+yt-dlp -x --audio-format mp3 -o "Fernando Mendes - O Por do Sol.mp3" "https://www.youtube.com/watch?v=SSo-vDobvxE"
+
+yt-dlp -x --audio-format mp3 -o "Whitney Houston - I Will Always Love You" "https://www.youtube.com/watch?v=3JWTaaS7LdU"
