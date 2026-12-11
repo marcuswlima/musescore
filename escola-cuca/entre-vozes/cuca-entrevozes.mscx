@@ -20,6 +20,7 @@
     <metaTag name="movementTitle"></metaTag>
     <metaTag name="platform">Linux</metaTag>
     <metaTag name="source"></metaTag>
+    <metaTag name="sourceRevisionId"></metaTag>
     <metaTag name="subtitle"></metaTag>
     <metaTag name="translator"></metaTag>
     <metaTag name="workNumber"></metaTag>
@@ -39501,6 +39502,7 @@
         </Measure>
       <Measure>
         <eid>V3sIArfTtxG_yZFno7ANUAC</eid>
+        <stretch>0.5</stretch>
         <voice>
           <Harmony>
             <rootCase>1</rootCase>
@@ -39567,6 +39569,7 @@
         </Measure>
       <Measure>
         <eid>SP58qDqBbVJ_0nVqzfhIe/J</eid>
+        <stretch>0.5</stretch>
         <voice>
           <Harmony>
             <rootCase>1</rootCase>
@@ -39661,7 +39664,12 @@
         </Measure>
       <Measure>
         <eid>8Cm6fcR/D4F_Fz94YbTeQ7N</eid>
+        <stretch>0.5</stretch>
         <voice>
+          <StaffText>
+            <eid>A8JqPJlUpSG_6w4ld+WEjKO</eid>
+            <text>melisma</text>
+            </StaffText>
           <Rest>
             <eid>JWIRLzE+qbJ_3Y+48J0uJn</eid>
             <durationType>measure</durationType>
@@ -39671,6 +39679,7 @@
         </Measure>
       <Measure>
         <eid>4bekx5+AEZL_vbvLg+6IhOO</eid>
+        <stretch>0.5</stretch>
         <voice>
           <Rest>
             <eid>Z6lUT6NLPn_giDsTj/0y/K</eid>
@@ -39681,7 +39690,15 @@
         </Measure>
       <Measure>
         <eid>7NsZCTMlQWP_7w7ykB0VXpL</eid>
+        <stretch>0.5</stretch>
         <voice>
+          <Harmony>
+            <rootCase>1</rootCase>
+            <harmonyInfo>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>JNwmtUYEmnJ_al33zS5PfiD</eid>
+            </Harmony>
           <Rest>
             <eid>5NhtRWZOxQC_vRJpue1UNuE</eid>
             <durationType>measure</durationType>
@@ -39691,7 +39708,18 @@
         </Measure>
       <Measure>
         <eid>cyRyGHDvP4I_Ujik2tqkEqC</eid>
+        <stretch>0.5</stretch>
         <voice>
+          <Harmony>
+            <rootCase>1</rootCase>
+            <bassCase>1</bassCase>
+            <harmonyInfo>
+              <name>maj7</name>
+              <root>19</root>
+              <bass>23</bass>
+              </harmonyInfo>
+            <eid>YS9nlJSghTF_Z8oq8GJDd5J</eid>
+            </Harmony>
           <Rest>
             <eid>S6upZACRcoM_qPx59p9efIJ</eid>
             <durationType>measure</durationType>
@@ -39701,22 +39729,59 @@
         </Measure>
       <Measure>
         <eid>YWDPKEfyOJM_GdM0VoCVFqF</eid>
+        <stretch>0.5</stretch>
         <voice>
+          <Harmony>
+            <harmonyInfo>
+              <name>sus4</name>
+              <root>20</root>
+              </harmonyInfo>
+            <eid>S4ud8z7r/yP_hfW2W7ce1nP</eid>
+            </Harmony>
           <Rest>
             <eid>bYicjHXvUFF_aJGddwPixn</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>half</durationType>
+            </Rest>
+          <Harmony>
+            <harmonyInfo>
+              <name>7</name>
+              <root>20</root>
+              </harmonyInfo>
+            <eid>2aLPtrFLO2F_oYGCeNYMoFM</eid>
+            </Harmony>
+          <Rest>
+            <eid>t113Pck4RVP_KQQ6ZXasAlP</eid>
+            <durationType>half</durationType>
             </Rest>
           </voice>
         </Measure>
       <Measure>
         <eid>iYJMIw/B1dL_6x9G/tg+/EE</eid>
+        <stretch>0.2</stretch>
+        <LayoutBreak>
+          <eid>/nhvrS7stx_lYuo6ItK1HP</eid>
+          <subtype>section</subtype>
+          </LayoutBreak>
+        <LayoutBreak>
+          <eid>PZ1F3pUYeLM_RF1PW57TLgF</eid>
+          <subtype>page</subtype>
+          </LayoutBreak>
         <voice>
+          <Harmony>
+            <harmonyInfo>
+              <root>19</root>
+              </harmonyInfo>
+            <eid>lO0aFWhAxfP_/UbyjLBt1RL</eid>
+            </Harmony>
           <Rest>
             <eid>lpEmFy7FwgO_lbq4pifbgJG</eid>
             <durationType>measure</durationType>
             <duration>4/4</duration>
             </Rest>
+          <BarLine>
+            <subtype>end</subtype>
+            <eid>y8ShcMnpGWO_B57TRdMOjTM</eid>
+            </BarLine>
           </voice>
         </Measure>
       <Measure>

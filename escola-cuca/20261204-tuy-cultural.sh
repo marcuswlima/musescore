@@ -47,6 +47,7 @@ repertorio=(
     "cev|13|Fly me to Moon"
     "cev|14|My Way"
     "cev|15-16|O por do Sol"
+    "cev|17|I Will Always Love You"
 )
 
 #############################
