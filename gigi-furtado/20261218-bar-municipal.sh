@@ -13,10 +13,10 @@ cd "$(dirname "$(readlink -f "$0")")"
 #############################
 # Configuração do show
 #############################
-quando="20261204"
-artista="escola-cuca"
-show="entre-vozes"
-local="tuy-cultural"
+quando="20261218"
+artista="gigi-furtado"
+show="djavan"
+local="bar-municipal"
 
 pasta="_pdfs"
 resultado="$pasta/$quando-$artista-$show-$local.pdf"
@@ -24,29 +24,25 @@ bluetooth_device="D8:08:31:71:15:A3"
 
 # Partituras de origem: apelido => arquivo .mscx
 declare -A fontes=(
-    [cev]="entre-vozes/cuca-entrevozes.mscx"
-    [ka]="../kataryna-avila/porto-ver-o-rio/kataryna-avila-porto-ver-o-rio.mscx"
-    [jl]="../juan-lennon/porto-ver-o-rio/ruan-lennon-porto-ver-o-rio.mscx"
-    [sa]="../simone-almeida/por-elas-e-pra-elas/202412/por-elas-e-pra-elas.mscx"
+    [dgf]="djavan/gigi-furtado-djavan.mscx"
 )
 
 # Repertório, na ordem do show: "apelido|páginas|título"
 repertorio=(
-    "cev|7-8|The Sound of Silence"
-    "cev|10-11|Close to You"
-    "cev|9|It's Too Late"
-    "cev|13|Fly me to Moon"
-    "cev|15-16|O por do Sol"
-    "ka|13-14|Pauapuxina"
-    "cev|4|A la Brasileira"
-    "cev|1|Retalhos de Cetim"
-    "cev|2|Amor Meu Grande Amor"
-    "jl|37-38|Presentimento"
-    "cev|3|Sangrando"
-    "cev|5-6|Tudo pode Mudar"
-    "sa|14|Madalena"
-    "cev|14|My Way"
-    "cev|17|I Will Always Love You"
+    "dgf|26|Tanta Saudade"
+    "dgf|2-3|Seduzir"
+    "dgf|4|Samurai"
+    "dgf|5|Se"
+    "dgf|7-8|NEM UM DIA"
+    "dgf|6|Azul"
+    "dgf|22-23|LINHA DO EQUADOR"
+    "dgf|16-17|Sina"
+    "dgf|28|Açaí"
+    "dgf|24|Nuvem Negra"
+    "dgf|11-12|Pétala"
+    "dgf|9-10|Cigano"
+    "dgf|13-14|Milagreiro"
+    "dgf|15|Meu Bem Querer"
 )
 
 #############################
