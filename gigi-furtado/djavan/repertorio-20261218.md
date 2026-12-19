@@ -21,19 +21,17 @@
 |16|ESQUINAS|Livia Amorim |(Dm)
 |17|BOA NOITE| Gigi |(Am)
 |18|CIGANO| Gigi |(E) 
-|19|Milagreiro| Gigi |(F) || Apenas Violão
+|19|Milagreiro| Gigi & Johan|(F) || banda toda
 |20|UM AMOR PURO| Gigi & SEVERO ALMEIDA|(A)
 |21|MEU BEM QUERER| SEVERO ALMEIDA|(E)
-|22|FALTANDO UM PEDAÇO| duo ?| (?)
+|22|FALTANDO UM PEDAÇO| duo ?| (E)
 |23|CAPIM| Gigi |(C) | 
 |24|Fato CONSUMADO| Gigi |(C)
 |25|Embola Bola| Gigi |(C) | |Violão e Pandeiro
 |26|FLOR DE LIS| Gigi & Marcia Yamada| (F) 
-|27|Aquele Um| Marcia Yamada| (?) - duo
-|28|AVIÃO| Gigi |(F) 
+|27|AVIÃO| Gigi |(F) 
+|28|SERRADO|Gigi | (Gm)|https://www.youtube.com/watch?v=g5T3o6c5nXs
 |29|LILÁS| Gigi |(Am)
-|30|SERRADO|Gigi | (Gm)|https://www.youtube.com/watch?v=g5T3o6c5nXs
-
 
 # Melhorar
 - Seduzir
