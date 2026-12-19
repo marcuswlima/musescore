@@ -9,7 +9,7 @@
 |04|NEM UM DIA| Gigi |(Gm) ||Reggae na 2° parte.
 |05|AZUL|Gigi |(Am)
 |06|LINHA DO EQUADOR|Gigi & Bia Bergman | (F)
-|07|SINA|Bia Bergman | (B)
+|07|SINA|Bia Bergman | (A)
 |08|LAMBADA DE SERPENTE|Gigi| (G)
 |09|AÇAÍ|Gigi| (E)
 |10|NUVEM NEGRA | Gigi/Renata Jacob |(B)
