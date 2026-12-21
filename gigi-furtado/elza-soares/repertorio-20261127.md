@@ -34,7 +34,7 @@ Aqui reverencio a Mulher do fim do Mundo.
 - https://youtu.be/LktbT06xgWk?si=EEpqPpPJqtHC7m9q
 - https://youtu.be/dX1-YA90Ffw?si=HRg1cHsg-xmAXgWP
 
-# 8•SE ACASO VOCÊ CHEGASSE (D)
+# 8•SE ACASO VOCÊ CHEGASSE (C)
 - https://youtu.be/3As4eWLNYtE?si=1RJS6CBSOAmRRVs9
 
 # 9•ESPUMAS AO VENTO
