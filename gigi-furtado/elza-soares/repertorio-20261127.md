@@ -1,31 +1,96 @@
-# Repertório
+# Abertura:  
 
-| # | Música | Cantor |Tom |link |Observação
-|:---:|--------|-------|-----|------------|------------|
-|01| BALANÇO ZONA SUL|Gigi |  F ||bossa
-|02| FADAS|Gigi |  Em ||tango
-|03| TRAJETÓRIA|Gigi |  Cm ||mais lenta
-|04| VOLTA POR CIMA|Gigi |  Em |https://youtu.be/MDL0vws-UCQ?si=3Cddlh2dSVb_hLhP|inicia apenas com piano
-|05| MORRO|Gigi |  Bm ||intro de guitarra e baixo glissando
-|06| ESPUMAS AO VENTO| Gigi|  Cm | https://youtu.be/7Oopftm9RUM?si=BTxSqG8n_kqtg4UN|Tango
-|07| ESTATUTO DA GAFIEIRA| Gigi|  F |https://youtu.be/AjwNxsmlJ6k?si=a9WAyiVpow8CZtgN|intro de guitarra distorcida
-|08| Solo de pandeiro| JP|  ||
-|09| CONVERSAS DE BOTEQUIM| Gigi|  ||Trecho/ Voz e Pandeiro
-|10| COM QUE ROUPA| Gigi|  ||Trecho/ Voz e Pandeiro
-|11| MALANDRO| Gigi| G |https://youtu.be/xZZr-Z3bK9k?si=3PzPBh5NwGtoRQCu|
-|12| MORENA ROSA| Gigi| G | https://youtu.be/LNBMu6yXJEs?si=X0bFT0gcQXAcqjIE|piano e pandeiro
-|13| SE ACASO VOCÊ CHEGASSE| Gigi| D ||
-|14| DURA NA QUEDA| Gigi| Gm |https://youtu.be/0HjDSMTTf8g?si=W5qcx8p5bxve0b7P
-|15| MARIA DE V MATILDE| Gigi| Fm ||
-|16| O QUE SE CALA| Gigi| Em |https://youtu.be/PFBzfCf2Uic?si=0h9FHWouzpUMg47k|inicia a capela
-|17| A CARNE| Gigi| Bm |https://youtu.be/ZK7mBScSpyk?si=x-oltRHfrqPt90T-|guitarra livre distorção
-|18| COMPORTAMENTO GERAL| Gigi & Rosa Cor| Am |https://youtu.be/DMT5G9d8YWE?si=ZFCsIrF3UXU1PrEu|
-|19| MEU GURI| Rosa Cor|  |https://youtu.be/SjxqOX5K4R8?si=V-RTUuzLsGPAoPBP|
-|20| MULHER DO FIM DO MUNDO|Gigi| Em  |https://youtu.be/FF4PEITbWrw?si=8_e6aka1Qw9zry1Y|
-|21| LIBERTAÇÃO|Gigi| Em  |https://youtu.be/6XrCS1GI2ec?si=T3oax3bgTbA1AIQl|
-|22| LATA D’ÁGUA|Gigi| Em  | https://youtu.be/tAeZ2S83hAk?si=1lX1dtZ_73TidwKa| muita bateria \| caixa, quando não tiver voz ,8/5
-|23| MAS QUE NADA|Gigi| Em  ||
-|24| DEIXA ISSO PRA LÁ  |Gigi|E|https://youtu.be/4mFlH_eqtnM?si=-vVXoZKUENtQVEHy
-|25| HOJE É DIA DE FESTA  |Gigi|Bm|https://youtu.be/WdmnYkIz9Sk?si=hQhhdmKTiF6zlVHg
-|26| SALVE A MOCIDADE  |Gigi|Bb|https://youtu.be/3OCkLd9bvto?si=1s4IxccYSqQSya6D
+# 1•MAS QUE NADA (instrumental) 
+- com solo de guitarra distorcida.
 
+# 🟢TEXTO AO SOM DO BATUQUE
+
+Elza Gomes da Conceição, a potência Elza Soares vinda diretamente do planeta fome se tornou fôlego, raiz e tempestade…. uma voz que transformou dor em canto e o chão da favela em palco do mundo. 
+Sua origem: ferro e flor.
+Seu corpo: pura resistência e mesmo quando ele pediu pausa, sua garganta se tornou eternidade.
+Aqui reverencio a Mulher do fim do Mundo.
+
+# 2•MULHER DO FIM DO MUNDO
+- (Nesta Tonalidade)  
+- https://youtu.be/FF4PEITbWrw?si=8_e6aka1Qw9zry1Y
+
+# 3•DURA NA QUEDA - Gm
+- https://youtu.be/0HjDSMTTf8g?si=W5qcx8p5bxve0b7P
+
+# 4•VOLTA POR CIMA 
+- já fazemos
+
+# 5•MALANDRO - G
+- já fazemos  
+- https://youtu.be/0d_g4tXtdeI?si=xWW0ybfyCGHUAJUj
+
+# 6•ESTATUTO DA GAFIEIRA
+- Nesta tonalidade
+- não teremos sax, a guitarra fará este papel e pode entrar distorcida quando o solo de sax for muito enérgico
+- https://youtu.be/AjwNxsmlJ6k?si=a9WAyiVpow8CZtgN
+
+# 7• SALTEI DE BANDA
+
+- https://youtu.be/LktbT06xgWk?si=EEpqPpPJqtHC7m9q
+- https://youtu.be/dX1-YA90Ffw?si=HRg1cHsg-xmAXgWP
+
+# 8•SE ACASO VOCÊ CHEGASSE
+- https://youtu.be/3As4eWLNYtE?si=1RJS6CBSOAmRRVs9
+
+# 9•ESPUMAS AO VENTO
+- Já fizemos
+- https://youtu.be/7Oopftm9RUM?si=BTxSqG8n_kqtg4UN
+
+# 10• MORRO
+- https://youtu.be/-6igOH2-psg?si=Lxc0lTceWFHF0vRh
+
+# 11•MARIA DE VILA MATILDE
+- Cadê meu celular…. Fm
+- https://youtu.be/87eOVdY7Cv4?si=ySb3gK3N9bkL9tSC
+
+# TEXTO
+
+# 12•TRAJETÓRIA  - Cm
+- já fazemos
+- https://youtu.be/NPykPpYTyYo?si=2IaH9gcEqiTnl9Lo
+
+# 13•LIBERTAÇÃO
+- (Nesta tonalidade)
+- https://youtu.be/6XrCS1GI2ec?si=T3oax3bgTbA1AIQl
+
+# 14•COMPORTAMENTO GERAL 
+- 🟢CONVIDADA: Rosa Cor
+- (solo)
+- https://youtu.be/DMT5G9d8YWE?si=ZFCsIrF3UXU1PrEu
+
+## 15•MEU GURI (dueto) 
+- (piano e tamborim apenas)
+- https://youtu.be/SjxqOX5K4R8?si=V-RTUuzLsGPAoPBP
+
+# 16•A CARNE 
+- (Nesta tonalidade)
+- (intro de guitarra livre c/ distorção)
+- https://youtu.be/ZK7mBScSpyk?si=x-oltRHfrqPt90T-
+
+# 17•O QUE SE CALA 
+- (inicia a capela)
+- https://youtu.be/PFBzfCf2Uic?si=0h9FHWouzpUMg47k
+
+# 18•LATA D’ÁGUA
+- https://youtu.be/tAeZ2S83hAk?si=1lX1dtZ_73TidwKa
+
+# AGRADECIMENTOS E APRESENTAÇÃO DA BANDA
+
+# 19•HOJE É DIA DE FESTA
+
+# 20 •SALVE A MOCIDADE.
+- (As duas nestas tonalidades)
+- https://youtu.be/WdmnYkIz9Sk?si=hQhhdmKTiF6zlVHg
+
+- https://youtu.be/3OCkLd9bvto?si=1s4IxccYSqQSya6D
+
+# BIS: 
+
+# MAS QUE NADA : Em
+- já fazemos
+- (cantado
