@@ -17,7 +17,7 @@ Aqui reverencio a Mulher do fim do Mundo.
 # 3•DURA NA QUEDA - Gm
 - https://youtu.be/0HjDSMTTf8g?si=W5qcx8p5bxve0b7P
 
-# 4•VOLTA POR CIMA 
+# 4•VOLTA POR CIMA (Em)
 - já fazemos
 
 # 5•MALANDRO - G
