@@ -30,6 +30,7 @@ declare -A fontes=(
 # Repertório, na ordem do show: "apelido|páginas|título"
 repertorio=(
     "esgf|2-3|O que se cala"
+    "esgf|4|Mulher do Fim do Mundo"
 )
 
 #############################
