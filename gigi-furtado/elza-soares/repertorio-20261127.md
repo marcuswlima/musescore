@@ -60,7 +60,7 @@ Aqui reverencio a Mulher do fim do Mundo.
 # 13 - LIBERTAÇÃO
 - [Referência](https://youtu.be/6XrCS1GI2ec?si=T3oax3bgTbA1AIQl)
 
-# 14 - COMPORTAMENTO GERAL 
+# 14 - COMPORTAMENTO GERAL (Am)
 - 🟢CONVIDADA: Rosa Cor
 - (solo)
 - [Referência](https://youtu.be/DMT5G9d8YWE?si=ZFCsIrF3UXU1PrEu)
