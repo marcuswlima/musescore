@@ -69,7 +69,7 @@ Aqui reverencio a Mulher do fim do Mundo.
 - (2 guitarras e tamborim )
 - [Referência](https://youtu.be/SjxqOX5K4R8?si=V-RTUuzLsGPAoPBP)
 
-# 16 - A CARNE 
+# 16 - A CARNE (Bm)
 - Nesta tonalidade
 - intro de guitarra livre c/ distorção
 - [Referência](https://youtu.be/ZK7mBScSpyk?si=x-oltRHfrqPt90T-)
