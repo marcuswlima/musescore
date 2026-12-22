@@ -65,8 +65,8 @@ Aqui reverencio a Mulher do fim do Mundo.
 - (solo)
 - [Referência](https://youtu.be/DMT5G9d8YWE?si=ZFCsIrF3UXU1PrEu)
 
-# 15 - MEU GURI (dueto) 
-- (piano e tamborim apenas)
+# 15 - MEU GURI (dueto) (G)
+- (2 guitarras e tamborim )
 - [Referência](https://youtu.be/SjxqOX5K4R8?si=V-RTUuzLsGPAoPBP)
 
 # 16 - A CARNE 
