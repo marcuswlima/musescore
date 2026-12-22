@@ -6686,6 +6686,18 @@
                 </location>
               </prev>
             </Spanner>
+          <Spanner type="Volta">
+            <Volta>
+              <beginText>2.</beginText>
+              <eid>Nei1/wblLOD_ccv/wSjylr</eid>
+              <endings>2</endings>
+              </Volta>
+            <next>
+              <location>
+                <measures>1</measures>
+                </location>
+              </next>
+            </Spanner>
           <Chord>
             <eid>Ux6WhQ6ll8D_oeWuylOt0aK</eid>
             <durationType>quarter</durationType>
@@ -6753,6 +6765,13 @@
               </harmonyInfo>
             <eid>q43XMiVZunB_e6jMtnIzqPB</eid>
             </Harmony>
+          <Spanner type="Volta">
+            <prev>
+              <location>
+                <measures>-1</measures>
+                </location>
+              </prev>
+            </Spanner>
           <Chord>
             <eid>OpMSluWB99H_htfdW9nJ3tD</eid>
             <durationType>quarter</durationType>
@@ -6876,6 +6895,14 @@
       <Measure>
         <eid>ILNO97m1PkF_Kkiev4vXw1K</eid>
         <endRepeat>2</endRepeat>
+        <Marker>
+          <eid>rtVkFIMLQxN_hrS8gtiDw/K</eid>
+          <style>repeat_right</style>
+          <size>15</size>
+          <bold>1</bold>
+          <text><b><font size="15"/>Fine</b></text>
+          <label>fine</label>
+          </Marker>
         <voice>
           <Harmony>
             <rootCase>1</rootCase>
