@@ -11,17 +11,15 @@ Seu corpo: pura resistência e mesmo quando ele pediu pausa, sua garganta se tor
 Aqui reverencio a Mulher do fim do Mundo.
 
 # 2•MULHER DO FIM DO MUNDO
-- (Nesta Tonalidade)  
-- https://youtu.be/FF4PEITbWrw?si=8_e6aka1Qw9zry1Y
+- [Referência](https://youtu.be/FF4PEITbWrw?si=8_e6aka1Qw9zry1Y)
+- [Ensaio](https://drive.google.com/file/d/1QkrcGKoOIZ9-GKDJCHIOO84zsO3if1Uf/view?usp=drive_link)
 
 # 3•DURA NA QUEDA - Gm
-- https://youtu.be/0HjDSMTTf8g?si=W5qcx8p5bxve0b7P
+- [Referência](https://youtu.be/0HjDSMTTf8g?si=W5qcx8p5bxve0b7P)
 
 # 4•VOLTA POR CIMA (Em)
-- já fazemos
 
 # 5•MALANDRO - G
-- já fazemos  
 - https://youtu.be/0d_g4tXtdeI?si=xWW0ybfyCGHUAJUj
 
 # 6•ESTATUTO DA GAFIEIRA
@@ -39,7 +37,8 @@ Aqui reverencio a Mulher do fim do Mundo.
 
 # 9•ESPUMAS AO VENTO (Cm)
 - Dramática 
-- https://youtu.be/7Oopftm9RUM?si=BTxSqG8n_kqtg4UN
+- [Referência](https://youtu.be/7Oopftm9RUM?si=BTxSqG8n_kqtg4UN)
+- [Ensaio](https://drive.google.com/file/d/17hLVCdWwuZkojO-sVcAl_lrtDAINDc9O/view?usp=drive_link)
 
 # 10• MORRO
 - https://youtu.be/-6igOH2-psg?si=Lxc0lTceWFHF0vRh

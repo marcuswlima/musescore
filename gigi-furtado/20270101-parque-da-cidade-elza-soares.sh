@@ -15,7 +15,7 @@ cd "$(dirname "$(readlink -f "$0")")"
 #############################
 quando="20270101"
 artista="gigi-furtado"
-show="elza-seares"
+show="elza-soares"
 local="parque-da-cidade"
 
 pasta="_pdfs"
