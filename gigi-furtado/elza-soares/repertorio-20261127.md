@@ -5,7 +5,7 @@
 # Documentação
 
 - [Partituras](https://drive.google.com/drive/folders/13BXA1MunemIs0zzQD2BIUrNO9YuJiMaD?usp=drive_link)
-- [Audios Ensaio](https://drive.google.com/drive/folders/1tnaZlkxe8b11buoeZtcIEJlkKpvQyV1h?usp=drive_link)
+- [Audios Ensaio](https://drive.google.com/drive/folders/1CAVbl0R1k9t4v-cKPXZgBDFFqPvxcttH?usp=drive_link)
 
 # Repertório  
 
