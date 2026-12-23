@@ -39,11 +39,13 @@ Aqui reverencio a Mulher do fim do Mundo.
 - não teremos sax, a guitarra fará este papel e pode entrar distorcida quando o solo de sax for muito enérgico
 - [YouTube](https://youtu.be/AjwNxsmlJ6k?si=a9WAyiVpow8CZtgN)
 - [Ensaio](https://drive.google.com/file/d/1LvhGXXV6BQjHeL54qtHr7ntSOSOm0VFr/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/1bIhZRmJ-26isQWi-2kFVrQYXSnS8x_q1/view?usp=drive_link)
 
 ## 7 -  SALTEI DE BANDA
 
 - [YouTube1](https://youtu.be/LktbT06xgWk?si=EEpqPpPJqtHC7m9q)
 - [YouTube2](https://youtu.be/dX1-YA90Ffw?si=HRg1cHsg-xmAXgWP)
+- [Partitura](https://drive.google.com/file/d/1FJBOVPq1w4Ni31dNtS7xwfrmI9vbl9PZ/view?usp=drive_link)
 
 ## 8 - SE ACASO VOCÊ CHEGASSE (C)
 - [YouTube](https://youtu.be/3As4eWLNYtE?si=1RJS6CBSOAmRRVs9)
@@ -57,11 +59,14 @@ Aqui reverencio a Mulher do fim do Mundo.
 ## 10 -  MORRO
 - [YouTube](https://youtu.be/-6igOH2-psg?si=Lxc0lTceWFHF0vRh)
 - [Ensaio](https://drive.google.com/file/d/1m2zR5nM-NMCqymctTLiR_G6SXSv9-NLC/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/1tpJ7JKhB7Y4poxc5Y3cL1GIpghJyArrR/view?usp=drive_link)
 
 ## 11 - MARIA DE VILA MATILDE - Fm
 - Cadê meu celular…
 - [YouTube](https://youtu.be/87eOVdY7Cv4?si=ySb3gK3N9bkL9tSC)
 - [Ensaio](https://drive.google.com/file/d/1bUO1qViTsw3jzAAIQP1Ii54Kv41iWAoX/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/13SPd1_5W95J8wPOXI42XoGWzk8xFqt1d/view?usp=drive_link)
+
 
 ## 12 - TRAJETÓRIA - Cm
 - [YouTube](https://youtu.be/NPykPpYTyYo?si=2IaH9gcEqiTnl9Lo)
@@ -70,6 +75,7 @@ Aqui reverencio a Mulher do fim do Mundo.
 ## 13 - LIBERTAÇÃO
 - [YouTube](https://youtu.be/6XrCS1GI2ec?si=T3oax3bgTbA1AIQl)
 - [Ensaio](https://drive.google.com/file/d/1DhGvO5lsp0N4zxjt2VfX41F4XdNtHLmW/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/1iXw1zp-iZFd_F2LPOwZ1KeB5RE1U8dw_/view?usp=drive_link)
 
 ## 14 - COMPORTAMENTO GERAL (Am)
 - 🟢CONVIDADA: Rosa Cor
@@ -96,17 +102,20 @@ Aqui reverencio a Mulher do fim do Mundo.
 ## 18 - LATA D’ÁGUA
 - [YouTube](https://youtu.be/tAeZ2S83hAk?si=1lX1dtZ_73TidwKa)
 - [Ensaio](https://drive.google.com/file/d/1oUmWMtnsl0PSh_B4SWIEQY9DBWvttj32/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/1jR8EeTvx-6-SaekR9nUeX8isvwvmSbE7/view?usp=drive_link)
 
 ## AGRADECIMENTOS E APRESENTAÇÃO DA BANDA
 
 ## 19 - HOJE É DIA DE FESTA
 - [Ensaio](https://drive.google.com/file/d/1SYFPqgDzoEqX_l4wLOKK5iwM9ssx_8oV/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/1YwT2NtQXS0uNvHzi8JU2unSH3keEG4_X/view?usp=drive_link)
 
 ## 20 - SALVE A MOCIDADE.
 - (As duas nestas tonalidades)
 - [YouTube](https://youtu.be/WdmnYkIz9Sk?si=hQhhdmKTiF6zlVHg)
 - [YouTube](https://youtu.be/3OCkLd9bvto?si=1s4IxccYSqQSya6D)
 - [Ensaio](https://drive.google.com/file/d/1h0Ei6wHNd6THypHQlYFDseAQAztdAM81/view?usp=drive_link)
+- [Partitura](https://drive.google.com/file/d/1VoH1Sltx1wRpPvwLHd3kWMUsrIKilT9s/view?usp=drive_link)
 
 
 ## 21 - MAS QUE NADA : Em
