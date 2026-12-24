@@ -2,7 +2,7 @@
 
 Índice geral das partituras MuseScore de Gigi Furtado, organizadas por artista homenageado.
 
-**Total:** 8 partituras · **44** músicas · **66** páginas
+**Total:** 8 partituras · **46** músicas · **70** páginas
 
 | Artista | Partitura | Músicas | Páginas |
 |---------|-----------|:-------:|:-------:|
@@ -10,7 +10,7 @@
 | [Caetano Veloso](#caetano-veloso) | [`caetano/gig-furtado-caetano.mscz`](caetano/gig-furtado-caetano.mscz) | 6 | 8 |
 | [Clara Nunes](#clara-nunes) | [`clara-nunes/gigi-futado-clara-nunes.mscx`](clara-nunes/gigi-futado-clara-nunes.mscx) | 2 | 4 |
 | [Djavan](#djavan) | [`djavan/gigi-furtado-djavan.mscx`](djavan/gigi-furtado-djavan.mscx) | 21 | 30 |
-| [Elza Soares](#elza-soares) | [`elza-soares/gigi-furtado-elza-soares.mscx`](elza-soares/gigi-furtado-elza-soares.mscx) | 2 | 4 |
+| [Elza Soares](#elza-soares) | [`elza-soares/gigi-furtado-elza-soares.mscx`](elza-soares/gigi-furtado-elza-soares.mscx) | 4 | 8 |
 | [Kizomba](#kizomba) | [`kizomba/gigi-furtado-kizomba.mscx`](kizomba/gigi-furtado-kizomba.mscx) | 1 | 1 |
 | [Maria Bethânia](#maria-bethânia) | [`maria-betania/gigi-furtado-maria-betania.mscx`](maria-betania/gigi-furtado-maria-betania.mscx) | 8 | 14 |
 | [Tom Jobim](#tom-jobim) | [`tom-jobin/gigi-furtado-tom-jobim.mscx`](tom-jobin/gigi-furtado-tom-jobim.mscx) | 2 | 2 |
@@ -89,14 +89,16 @@ A página 1 é capa/índice.
 ## Elza Soares
 
 Partitura MuseScore: [`gigi-furtado-elza-soares.mscx`](elza-soares/gigi-furtado-elza-soares.mscx)  
-Músicas: **2** · Páginas no total: **4**
+Músicas: **4** · Páginas no total: **8**
 
-A página 1 está em branco.
+A página 1 está em branco e a página 8 contém apenas compassos vazios.
 
 | # | Título | Tom | Compasso | Autor | Páginas |
 |:-:|--------|:---:|:--------:|-------|:-------:|
 | 01 | O Que Se Cala | F#m | 4/4 | Douglas Germano | 2 (pp. 2–3) |
 | 02 | Mulher do Fim do Mundo | Em | 4/4 | Rômulo Fróes, Alice Coutinho | 1 (p. 4) |
+| 03 | Maria de Villa Matilde | Fm | 4/4, 2/4 | Douglas Germano | 2 (pp. 5–6) |
+| 04 | Volta Por Cima | Em | 4/4 | Paulo Vanzolini | 1 (p. 7) |
 
 ## Kizomba
 
